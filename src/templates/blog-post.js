@@ -9,7 +9,6 @@ import SEO from '../components/SEO';
 import Panel from '../components/Panel';
 import { formatPostDate, formatReadingTime } from '../utils/helpers';
 import { rhythm, scale } from '../utils/typography';
-import { codeToLanguage, createLanguageLink, loadFontsForCode } from '../utils/i18n';
 
 const GITHUB_USERNAME = 'bencooper222';
 const GITHUB_REPO_NAME = 'benc-blog';
