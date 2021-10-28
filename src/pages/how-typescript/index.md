@@ -1,3 +1,9 @@
+---
+title: I'm using Typescript. What code can I run??
+date: '2021-10-27'
+spoiler: Me attempting to figure out if I can write ?? in my code and going way too deep into it.
+---
+
 Javascript is confusing and Typescript doubly so because of all the config options it presents. This document has Ben's understanding of how Typescript configuration affects which language features you can use because he was confused and wanted to write it down.
 
 There are three main things that affect what sort of code you can write:
