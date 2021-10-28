@@ -45,7 +45,6 @@
   },
   "devDependencies": {
     "eslint": "^5.16.0",
-    "gatsby-plugin-webpack-bundle-analyser-v2": "^1",
     "prettier": "^1.19.1"
   },
   "homepage": "https://blog.benc.io",

@@ -21,7 +21,6 @@ module.exports = {
       resolve: `gatsby-transformer-remark`,
       options: {
         plugins: [
-          'gatsby-remark-slug',
           {
             resolve: `gatsby-remark-images`,
             options: {
@@ -158,10 +157,6 @@ module.exports = {
       options: {
         plugins: ['gatsby-remark-numbered-footnotes'],
       },
-    },
-    {
-      resolve: 'gatsby-plugin-webpack-bundle-analyser-v2',
-      options: { openAnalyzer: false, analyzerMode: 'static' },
     },
   ],
 };
