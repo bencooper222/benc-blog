@@ -9,8 +9,8 @@ I'm less familiar with the political terrain here. It's also harder to learn; th
 basically seems to function with speed inverse to the size of the city: the best sources in Seattle are
 comparable to the worst sources in Chicago[^1].
 
-However, the Feb 15, 2023 ballot in King County has one question on it and I figured it was worth writing
-my thoughts on it.
+However, the Feb 15, 2023 ballot in King County has one question on it and it upset me enough that it got
+me to write this.
 
 # Seattle Initiative 135
 
