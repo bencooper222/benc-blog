@@ -14,6 +14,10 @@ me to write this.
 
 # Seattle Initiative 135
 
+## How should I vote?
+
+I mean, you should probably read the whole post but if you're busy, **vote no** and close the page.
+
 ## What is it?
 
 Seattle initiative 135 would establish a "Public Development Authority (PDA)" which (per the initiative's
@@ -30,10 +34,6 @@ Were (and there is a considerable amount of uncertainty as to whether or not it 
 housing stock, it would be permitted to rent to anyone making up to 120% of Seattle's median income. For
 a family of four, that would be any family earning less than \$145,088. The rent would not be permitted
 to exceed 30% of tenant income.
-
-## How should I vote?
-
-I mean, you should probably read the why section below but if you're busy, vote no and close the page.
 
 ## Why should I vote no?
 
