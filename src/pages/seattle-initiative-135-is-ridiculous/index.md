@@ -41,8 +41,8 @@ I could make a pro-housing argument against this initiative - I think so long as
 difficult (there's an apartment near where I live that's going through design review: it's replacing an
 ugly parking lot with rats in it), it's just a waste of time to create new agencies dedicated to building
 housing (they'll have to go through the same design review and all the other barriers that slow housing
-construction). This initiative is such a procedural mess that I don't think you even have to dive into
-the details of building more housing.
+construction). That said, this proposal is such a procedural mess that I don't think you even have to
+dive into the details of building more housing.
 
 ### Zero money dedicated to housing
 
