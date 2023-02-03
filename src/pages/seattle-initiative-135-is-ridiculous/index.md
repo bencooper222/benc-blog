@@ -50,7 +50,7 @@ An obvious thing you might do if you wanted to start a public housing agency is 
 buy or build houses. The authors of this initiative decided to go in a different direction.
 
 This initiative allocates about ~\$750K for starting up this agency and running it for the first 18
-months (an amount, I would note that could build
+months (an amount, I would note, that could build
 [about](https://www.homeadvisor.com/cost/architects-and-engineers/build-house-seattle/) two homes that
 could actually house people) but absolutely nothing to actually manage property, instead depending on
 hypothetical future allocations from the Seattle City Council. Will those allocations be forthcoming? No
@@ -77,9 +77,10 @@ I can't overstate how much I hate this. The horniness of the American political 
 servants' time writing reports ruins projects. We spend more time thinking about doing projects rather
 than doing them and this ultimately bolsters the conservative anti-government agenda. Private actors
 don't have to write massive reports before doing things while conservatives and so-called liberals
-delight in saddling government with writing giant essays. Nobody will read that PDF except legal
-arsonists dedicating to ruining the project by finding some malformed fact pattern that will consume city
-resources and time on a multi-year court fight.
+delight in saddling government with writing essays like they're high schoolers studying for the SAT. And,
+at the end of the day, nobody will read that PDF except legal arsonists dedicating to ruining the project
+by finding some slightly malformed fact pattern that will consume city resources and time on a multi-year
+court fight.
 
 If you believe government should do more things, that doesn't just mean funding them or stopping
 malevolent corporate lobbying, it means actually expanding what they can do without begging permission.
