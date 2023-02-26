@@ -1,6 +1,6 @@
 ---
 title:
-  My extremely-definitive-inarguable-perfectly-exactly-totally-flawless-above-reproach ranking of museums
+  My extremely-definitive-inarguable-perfectly-exact-totally-flawless-above-reproach ranking of museums
 date: '2023-02-25'
 spoiler: My ranking of museums that I've been to.
 ---
