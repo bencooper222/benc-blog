@@ -1,0 +1,239 @@
+---
+title:
+  My extremely-definitive-inarguable-perfectly-exactly-totally-flawless-above-reproach ranking of museums
+date: '2023-02-25'
+spoiler: My ranking of museums that I've been to.
+---
+
+I adore museums. The main reason my parents took me downtown (Chicago) as a kid was to go to museums and
+it was our default thing to do in cities. I have a super vivid memory of my brother screaming "no more
+castles" at the Taj in Agra after spending half our time in London and Delhi (most of which's museums are
+castle-like buildings) because of the sheer quantity of them we visited. I've been made fun of by my exes
+several times for taking them to museums for dates and by friends for dragging them to a museum and then
+progressing too slowly: they're important to who I am!
+
+As follows is my ranking of the museums that I've been to, in order. If it has an \* near it, I've been
+to it but not recently enough to be confident in my ranking. I'm not counting aquariums but I'm counting
+planetariums or similar
+
+# Museum of Anthropology - Mexico City, Mexico
+
+It's hard to overstate how good this museum is. It does have the advantage of covering a subject that the
+West (sadly) mostly ignores but the sheer quantity of artifacts is staggering. It contains the Aztec
+Sunstone (yes, the one you're thinking of) as well as original burials from Teotihuacan (the city that
+preceded CDMX before Cortés razed it). I deeply regret not reading
+[this](https://www.amazon.com/Fire-Blood-T-R-Fehrenbach/dp/0306806282) book before going but it was still
+an incredible experience.
+
+It also has a cool looking, Changi-style (or perhaps SIN is CDMX-Museum-of-Anthropology-style?) outdoor
+waterfall for some reason.
+
+Come prepared with Google translate for the labels and to deal with irritating guards - they don't like
+Americans.
+
+# The Met - New York City, New York
+
+The continent's other mega-city comes in strong here. Frankly, I feel misled by the recommendations for
+MoMA over The Met. I spent over 4 hours in here and I think covered about half the exhibits. The Egyptian
+exhibits were swoon-worthy (I spent at least 15 minutes just staring at the collection of scarabs
+steatite scarabs).
+
+The sheer amount of space the Met has available really shines - they just fucking took a Frank Llyod
+Wright build and dropped it in the middle of Manhattan[^1]. They also have plenty of open atriums that
+give the artifacts physical space to shine.
+
+They had one exhibit - that seemed temporary - that paired an Egyptian artifact with another artifact
+from the continent that represented the same motif. I thought it was a brilliant way of bringing
+non-Egyptian cultures to the fore by linking them to a culture that is universally admired. It doesn't
+hurt that the Met has access to some of the most incredible artifacts of that culture.
+
+Besides that, I quite enjoyed the exhibit on British art. We rarely get to examine English culture in a
+vacuum (because they insisted on pressing it onto... everywhere) but this did as good a job as you could.
+The teapots in particular were extremely pretty.
+
+# \*British Museum - London, United Kingdom
+
+I went here when I was ten and don't have a great memory of it. I remember being floored at the Rosetta
+Stone and mildly impressed with the Elgin Marbles but the overriding memory I have is of **too much**.
+That's probably a good signal that an adult would enjoy the museum and its reputation is
+self-recommending.
+
+# Field Museum - Chicago, Illinois
+
+Field Museum is "the" Chicago Museum - if a special exhibit comes to town, it's probably coming here.
+
+It's titled as a natural history museum but its status as "the" museum means it inherently covers more -
+it has large exhibits on Meso-American and Egyptian civilizations that are as well-crafted (but perhaps
+not as extensive in terms of artifacts).
+
+Perhaps the greatest endorsement of this museum is that they were willing to shift their iconic T-Rex,
+Sue (which is assuredly what you picture in your head when you think "T-Rex skeleton") out of the main
+hall as paleontology caught up to the reality that it probably was a poor representation of the overall
+taxonomic group that was dinosaurs. It's still weird to walk in and not see Sue though.
+
+# The Museum of Science and Industry (MSI) - Chicago, Illinois
+
+The Field Museum is objectively better but I have a soft spot for this place. As a kid it drove my
+interest in math and science and the demonstrations are no less cool as an adult.
+
+If you can, go around Christmas - they have a big ass tree that's very pretty.
+
+**Pay to go inside the U-505**. It is highly unlikely you will enter a submarine of any type during your
+lifetime and to go inside one that was in service is a rare opportunity. The exhibit surrounding it is
+free so no need to pay to go a second time but going once is a must.
+
+# Mani Bhavan Gandhi Sangrahalaya - Mumbai, India
+
+This was Gandhi's Mumbai headquarters. It has many of his personal artifacts and there are scholars
+visibly working in it. Well worth the time and nominal fee.
+
+# Museum of Modern Art (MoMA) - New York City, New York
+
+I am not the best at appreciating art so this probably should be ranked higher.
+
+I enjoyed many of the contemporary artists they had on display and had the confused indifference to the
+rest (plus or minus a few famous pieces, _Starry Night_ is _Starry Night_ no matter how ignorant you are)
+that I unfortunately usually do with art.
+
+As a result of this visit, I will probably acquire a print of Ellsworth Kelly and I would like to acquire
+a clip of Refik Anadol's AI hallucinations but they do not seem to be publicly available.
+
+Their design store is fine but overhyped. Probably had more value pre-internet when it was harder to find
+pretty and cool objects.
+
+# The Museum of Flight, Seattle, Washington
+
+The second best air and space museum in the country (the Smithsonian's is widely regarded as better), the
+proximity to Boeing makes this place incredible. Most anything Boeing has built, they have one.
+Highlights include a space shuttle and a 747.
+
+Great place to take WW2 buffs/men.
+
+# Seattle Asian Art Museum
+
+Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
+Their contemporary art is the standout in my opinion - don't miss the Yang Yongliang exhibit - he blends
+traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
+taste.
+
+The South Asian artifacts they have are lovely.
+
+# Cahokia Museum - Collinsville, IL (next to St. Louis)
+
+Cahokia is criminally underhyped - there are not many places you will see evidence pre-Colombian North
+American urbanism. I deeply wish the Americas had developed a useful corn and agriculture earlier than
+they did - it would have been interesting to see what a culture totally foreign to Eurasia but just as
+advanced would have looked like.
+
+# Keralam - Museum of History and Heritage - Thiruvananthapuram, India
+
+You have to be interested in the subject matter to enjoy this museum (although what are you doing in
+Trivandrum if you're not interested in Kerala??) because the curation is the typical low quality of
+Indian museums. They have some cool stuff though and seem to be able to take advantage of the fact that
+the British didn't seem to care enough to steal their stuff.
+
+(they also weirdly have some natural history stuff? If you've been to any Western natural history museum,
+it's eons ahead, don't bother with those exhibits)
+
+# USS Midway - San Diego, California
+
+I might be stretching calling this a museum but it has plenty of exhibit-like rooms. Aircraft carriers
+are cool.
+
+# Nordic Museum - Seattle, Washington
+
+It's hard to not enjoy a place so clearly obsessed with its subject material. It definitely exaggerates
+in places but... come on, you're not going to ever find another museum that goes so into Nordic-Americans
+and their history. Check their special exhibit, you might get lucky - my friend got in during an IKEA
+exhibit, I got in during a loan from Sweden's Nationalmuseum.
+
+# \*Adler Planetariaum - Chicago, Illinois
+
+Maybe I'm being unfair but I don't recall this having anything you couldn't easily experience online. The
+value here is in being put into a space-mood and catching a planetariums how, not in the exhibits.
+
+# Prince of Wales Museum - Mumbai, India
+
+As with many things in Mumbai, nationalistic local governments have officially named it after some
+Marathi ruler that no one except them cares about instead of retaining the original British name that
+everyone uses anyways. The actual name is Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (Sangrahalaya
+means museum) and congrats to you if you remember that.
+
+This place is not great, at least in comparison to expectations. The curation is bad, the artifacts are
+boring, and the guards will probably try to scam you on the ticket price. I will very reluctantly say it
+is worth the hour or two it will take you (the top museum is the #2 city in a place as big and old as
+India should take you considerably longer but here we are!) but... ugh. Mumbai is a great city to visit
+but it does not have the best tourist attractions.
+
+The highlights for me were the (I think temporary?) exhibit on Indian textiles (which are usually
+underrepresented, probably due to their usually-feminine origins) and the history of Indian currency.
+
+# Museum of Popular Culture (MoPOP) - Seattle, Washington
+
+This place probably isn't for me but I was not super impressed. I guess learning about Nirvana and some
+old sci-fi movies is cool.
+
+# Museum of History and Industry (MOHAI) - Seattle, Washington
+
+The Pacific Northwest became interesting in 1916 when Boeing was founded; most everything else is a
+prequel. MOHAI does not prioritize accgiordingly.
+
+# \*Frist Art Museuem - Nashville, Tennessee
+
+My experience here is coming on a university event as an 18-year-old, looking at some cool antique cars
+(special exhibit) and a few paintings and then trying to leave at which point I was not allowed to leave
+and was instead locked instead a building I did not want to be in for an additional hour. Go Commodores!
+
+## Museums I want to go to
+
+(but like I'll go to most museums if I'm in their city long enough)
+
+- British Museum - London, United Kingdom (again, as an adult)
+- Museum of Islamic Art - Doha, Qatar (if I get over my allergy to funding middle eastern dictators)
+- Vatican Museums - Vatican City
+- Art Institute of Chicago - oops this is embarrassing
+- Museum of Contemporary Art - Chicago, Illinois
+- Chicago History Museum
+- National Palace Museum - Taipei, Taiwan (they stole all the best stuff from the CCP)
+- War Remnants Museum - Ho Chi Minh City, Vietnam
+- Museum of Anthropology at UBC - Vancouver, Canada
+- Museum of Egyptian Antiquities - Cairo, Egypt (reluctantly included because everything else I've heard
+  of visiting Egypt is awful)
+- National Museum - New Delhi, India (Indian museums tend to have bad curation but I'm hoping the quality
+  of the underlying topic bails them out)
+- Seattle Art Museum - I literally work in the same building as this.
+
+# Places that call themselves museums but come on
+
+## St. Louis (STL) City Museum
+
+This is basically a children's museum for adults and it's incredibly fun. I barely have to recommend this
+because if you're visiting St. Louis, you'll definitely go.
+
+## Chicago Children's Museum
+
+I have incredibly fond memories of my mom dealing with me and my brother misbehaving on the blue line to
+take us here only to deal with us misbehave there. I hope to go back someday with children of my own.
+
+## The House on the Rock - Spring Green, Wisconsin
+
+I don't even know what to call this place but it's fucking weird. Go develop an idea of what the STL City
+Museum is and then think that but on cocaine.
+
+## Pacific Science Center - Seattle, Washington
+
+It's closer to a children's museum than a true museum which is totally fine. It's quite good for what it
+is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
+
+# Unranked
+
+I've been to these but have exactly zero memories so who knows
+
+- Smithsonian American History
+- Smithsonian Air and Space
+- Smithsonian Natural History
+
+[^1]:
+
+  Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest
+  but you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
