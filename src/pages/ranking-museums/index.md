@@ -6,11 +6,11 @@ spoiler: My ranking of museums that I've been to.
 ---
 
 I love museums. The main reason my parents took me downtown (Chicago) as a kid was to go to museums and
-it was our default thing to do in cities. I have a super vivid memory of my brother screaming "no more
-castles" at the Taj in Agra after spending half our time in London and Delhi (most of which's museums are
-castle-like buildings) because of the sheer quantity of them we visited. I've been made fun of by my exes
-several times for taking them to museums for dates and by friends for dragging them to a museum and then
-progressing too slowly: they're important to who I am!
+it was our default thing to do when visiting cities. I have a super vivid memory of my brother screaming
+"no more castles" at the Taj in Agra after spending half our time in London and Delhi (most of which's
+museums are castle-like buildings) because of the sheer quantity of them we visited. I've been made fun
+of by my exes several times for taking them to museums for dates and by friends for dragging them to a
+museum and then progressing too slowly: they're important to who I am!
 
 As follows is my ranking of the museums that I've been to, in order. If it has an \* near it, I've been
 to it but not recently enough to be confident in my ranking. I'm not counting aquariums but I'm counting
