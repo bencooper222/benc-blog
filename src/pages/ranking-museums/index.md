@@ -5,7 +5,7 @@ date: '2023-02-25'
 spoiler: My ranking of museums that I've been to.
 ---
 
-I adore museums. The main reason my parents took me downtown (Chicago) as a kid was to go to museums and
+I love museums. The main reason my parents took me downtown (Chicago) as a kid was to go to museums and
 it was our default thing to do in cities. I have a super vivid memory of my brother screaming "no more
 castles" at the Taj in Agra after spending half our time in London and Delhi (most of which's museums are
 castle-like buildings) because of the sheer quantity of them we visited. I've been made fun of by my exes
