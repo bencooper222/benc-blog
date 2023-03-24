@@ -31,58 +31,6 @@ waterfall for some reason.
 Come prepared with Google translate for the labels and to deal with irritating guards - they don't like
 Americans.
 
-<!-- TO add: Textile Museum, Udvar-Hazy Air and Space, Renwick Gallery, American History, Natural History -->
-
-# Textile Museum - Washington, DC
-
-I'm very lucky that I was staying a short walk from here and stumbled upon it, otherwise I never would
-have known it existed. This museum will take you a short time - 90 minutes, tops - but it shines in terms
-of density of quality. The technology of fabric is criminally underrated - probably because it's
-traditionally associated with womenwork (I recommend <BOOK HERE> to learn more) - and their examples of
-different techniques across the world did a good job showing that. The highlights:
-
-- they had a toy loom that was definitely meant for kids but I was the only one there and got to see how
-  much I would suck as a weaver
-- their special exhibit (till July 1, 2023) on Islamic carpets and shawls was a personal thrill for me. I
-  also learned that a carpet salesman in New Delhi in 2007 _probably_ scammed my family.
-- on their top floor, they had a floor length display of suspended thin cords, at a density such that it
-  was legitimately disorienting. If you must see a picture to persuade yourself to go, google "blah blah"
-  but if you can take me at my word, I think you'll enjoy the display more sight-unseen.
-- they had a quipu (the fabric based recording method the Incas used to quite succesfully maintain a sate
-  before the Eurasian technology of paper came to the new world)
-
-# Udvar-Hazy Air and Space Museum - Washington, DC
-
-**This is not the Air and Space Museum you are thinking of!**
-
-America is very lucky that Mr. Udvar-Hazy decided to leave Hungary and come here. The first Air and Space
-Museum on the National Mall is already a goddamn delight (it's not ranked because I don't remember
-specifics, just good vibes) and this is just more of that. It's less curated than the original because
-its selling point is quantity. Aircraft of every vintage you can think of, from every war (including an
-example of balloon tech from the civil war) you can think of, and from other countries too: they have
-several unique examples of Japanese and German aircraft. It's interesting to look at them and see where
-they diverged from American designs but also where the laws of physics forced convergence.
-
-My highlights:
-
-- the entrance of the main hall has a Predator drone staring straight at it which is vaguely
-  disconcerting
-- The _Enola Gay_ - the B-2 that dropped The Bomb on Hiroshima - is there. I don't quite know how to
-  describe how I felt looking at it.
-- The _Discovery_ space shuttle is there which extended by guilt of owning the LEGO set for many months
-  and having not started it.
-
-Many people there seemed to enjoy looking at the Boeing 707 (well, a 707 prototype). The Museum of
-Science and Industry has one you can walk into so it didn't excite me as much.
-
-# Renwick Gallery - Washington, DC
-
-I'm not sure if this counts as a sleeper pick or not? A couple people recommend it to me but it didn't
-come across my radar at all on online searches.
-
-This seems to be the Smithsonian's place to put contemporary art. It's quite small - no more than 10
-galleries across two floors - but that makes the curation shine all the more. My friend and I spent a
-decent amount of time trying to figure out
 
 # The Met - New York City, New York
 
@@ -124,6 +72,52 @@ Sue (which is assuredly what you picture in your head when you think "T-Rex skel
 hall as paleontology caught up to the reality that it probably was a poor representation of the overall
 taxonomic group that was dinosaurs. It's still weird to walk in and not see Sue though.
 
+# Textile Museum - Washington, DC
+
+I'm very lucky that I was staying a short walk from here and stumbled upon it, otherwise I never would
+have known it existed. This museum will take you a short time - 90 minutes, tops - but it shines in terms
+of density of quality. The technology of fabric is criminally underrated - probably because it's
+traditionally associated with women (I recommend [*The Fabric of Civilization*](https://www.goodreads.com/en/book/show/52686790) to learn more) - and their examples of
+different techniques across the world did a good job showing that. The highlights:
+
+- they had a toy loom that was definitely meant for kids but I was the only one there and got to see how
+  much I would suck as a weaver
+- their special exhibit (till July 1, 2023) on Islamic carpets and shawls was a personal thrill for me. I
+  also learned that a carpet salesman in New Delhi in 2007 probably scammed my family.
+- on their top floor, they had a floor length display of suspended thin cords, at a density such that it
+  was legitimately disorienting. If you must see a picture to persuade yourself to go, google "Anne Lindberg: what color is divine light?"
+  but if you can take me at my word, I think you'll enjoy the display more without seeing a picture beforehand.
+- they had a quipu (the fabric based recording method the Incas used to quite successfully maintain a state
+  before the Eurasian technology of paper came to the new world)
+
+
+
+# Udvar-Hazy Air and Space Museum - Washington, DC
+
+**This is not the Air and Space Museum you are thinking of!**
+
+America is very lucky that Mr. Udvar-Hazy decided to leave Hungary and come here. The first Air and Space
+Museum on the National Mall is already a goddamn delight (it's not ranked because I don't remember
+specifics, just good vibes) and this is just more of that. It's less curated than the original because
+its selling point is quantity. Aircraft of every vintage you can think of, from every war (including an
+example of balloon tech from the civil war) you can think of, and from other countries too: they have
+several unique examples of Japanese and German aircraft. It's interesting to look at them and see where
+they diverged from American designs but also where the laws of physics forced convergence.
+
+My highlights:
+
+- the entrance of the main hall has a Predator drone staring straight at it which is vaguely
+  disconcerting
+- The _Enola Gay_ - the B-2 that dropped The Bomb on Hiroshima - is there. I don't quite know how to
+  describe how I felt looking at it.
+- The _Discovery_ space shuttle is there which extended by guilt of owning the LEGO set for many months
+  and having not started it.
+
+Many people there seemed to enjoy looking at the Boeing 707 (well, a 707 prototype). The Museum of
+Science and Industry has one you can walk into so it didn't excite me as much.
+
+
+
 # The Museum of Science and Industry (MSI) - Chicago, Illinois
 
 The Field Museum is objectively better but I have a soft spot for this place. As a kid it drove my
@@ -134,6 +128,17 @@ If you can, go around Christmas - they have a big ass tree that's very pretty.
 **Pay to go inside the U-505**. It is highly unlikely you will enter a submarine of any type during your
 lifetime and to go inside one that was in service is a rare opportunity. The exhibit surrounding it is
 free so no need to pay to go a second time but going once is a must.
+
+
+# Renwick Gallery - Washington, DC
+
+I'm not sure if this counts as a sleeper pick or not? A couple people recommended it to me but it didn't
+come across my radar at all on online searches.
+
+This seems to be the Smithsonian's place to put contemporary art. It's quite small - no more than 10
+galleries across two floors - but that makes the curation shine all the more. My friend and I spent a
+decent amount of time trying to figure out how a few of the wooden things were made. [The room-size display](https://americanart.si.edu/exhibitions/echelman) by Janet Echelman was the obvious highlight but everything was great.
+
 
 # Mani Bhavan Gandhi Sangrahalaya - Mumbai, India
 
@@ -153,10 +158,15 @@ a clip of Refik Anadol's AI hallucinations but they do not seem to be publicly a
 
 Their design store is fine but overhyped. Probably had more value pre-internet when it was harder to find
 pretty and cool objects.
+# Museum of Natural History - Washington, DC
+
+Dinosaurs are cool, the Hope Diamond is worth seeing, everything else is pretty meh. I was hoping the exhibit on Africa would be interesting but it was not. Even the dinosaurs were presented worse than I would have liked.
+
+The ranking of this below Field Museum is mostly driven by the ways in which the Field Museum isn't a natural history museum, specifically the Egyptian and African exhibits. As a natural history museum, the Museum of Natural History is better.
 
 # The Museum of Flight, Seattle, Washington
 
-The second best air and space museum in the country (the Smithsonian's is widely regarded as better), the
+One of the best air and space museums in the country (the Smithsonians' are widely regarded as better), the
 proximity to Boeing makes this place incredible. Most anything Boeing has built, they have one.
 Highlights include a space shuttle and a 747.
 
@@ -177,6 +187,14 @@ Cahokia is criminally underhyped - there are not many places you will see eviden
 American urbanism. I deeply wish the Americas had developed a useful corn and agriculture earlier than
 they did - it would have been interesting to see what a culture totally foreign to Eurasia but just as
 advanced would have looked like.
+
+# Museum of American History - Washington, DC
+
+Overrated for adults. The Star-Spangled Banner is great - and something most Americans should strive to see - as is the exhibit around it. A few other exhibits I enjoyed:
+
+- A display of a bunch of currency (mostly American, some foreign). I enjoyed this more than I would have because I've seen a similar exhibit in Mumbai and it was fun to contrast.
+- An exhibit of electricity and other heavy-industry tools. It was elucidating to see the development of them, how American-driven that was, and then despair that China entirely dominates this sort of industry today.
+
 
 # Keralam - Museum of History and Heritage - Thiruvananthapuram, India
 
@@ -255,6 +273,7 @@ and was instead locked instead a building I did not want to be in for an additio
 - National Museum - New Delhi, India (Indian museums tend to have bad curation but I'm hoping the quality
   of the underlying topic bails them out)
 - Seattle Art Museum - I literally work in the same building as this.
+- Museo Textil de Oaxaca
 
 # Places that call themselves museums but come on
 
