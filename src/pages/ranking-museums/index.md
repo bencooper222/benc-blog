@@ -31,7 +31,6 @@ waterfall for some reason.
 Come prepared with Google translate for the labels and to deal with irritating guards - they don't like
 Americans.
 
-
 # The Met - New York City, New York
 
 The continent's other mega-city comes in strong here. Frankly, I feel misled by the recommendations for
@@ -77,20 +76,20 @@ taxonomic group that was dinosaurs. It's still weird to walk in and not see Sue 
 I'm very lucky that I was staying a short walk from here and stumbled upon it, otherwise I never would
 have known it existed. This museum will take you a short time - 90 minutes, tops - but it shines in terms
 of density of quality. The technology of fabric is criminally underrated - probably because it's
-traditionally associated with women (I recommend [*The Fabric of Civilization*](https://www.goodreads.com/en/book/show/52686790) to learn more) - and their examples of
-different techniques across the world did a good job showing that. The highlights:
+traditionally associated with women (I recommend
+[_The Fabric of Civilization_](https://www.goodreads.com/en/book/show/52686790) to learn more) - and
+their examples of different techniques across the world did a good job showing that. The highlights:
 
 - they had a toy loom that was definitely meant for kids but I was the only one there and got to see how
   much I would suck as a weaver
 - their special exhibit (till July 1, 2023) on Islamic carpets and shawls was a personal thrill for me. I
   also learned that a carpet salesman in New Delhi in 2007 probably scammed my family.
 - on their top floor, they had a floor length display of suspended thin cords, at a density such that it
-  was legitimately disorienting. If you must see a picture to persuade yourself to go, google "Anne Lindberg: what color is divine light?"
-  but if you can take me at my word, I think you'll enjoy the display more without seeing a picture beforehand.
-- they had a quipu (the fabric based recording method the Incas used to quite successfully maintain a state
-  before the Eurasian technology of paper came to the new world)
-
-
+  was legitimately disorienting. If you must see a picture to persuade yourself to go, google "Anne
+  Lindberg: what color is divine light?" but if you can take me at my word, I think you'll enjoy the
+  display more without seeing a picture beforehand.
+- they had a quipu (the fabric based recording method the Incas used to quite successfully maintain a
+  state before the Eurasian technology of paper came to the new world)
 
 # Udvar-Hazy Air and Space Museum - Washington, DC
 
@@ -116,8 +115,6 @@ My highlights:
 Many people there seemed to enjoy looking at the Boeing 707 (well, a 707 prototype). The Museum of
 Science and Industry has one you can walk into so it didn't excite me as much.
 
-
-
 # The Museum of Science and Industry (MSI) - Chicago, Illinois
 
 The Field Museum is objectively better but I have a soft spot for this place. As a kid it drove my
@@ -129,7 +126,6 @@ If you can, go around Christmas - they have a big ass tree that's very pretty.
 lifetime and to go inside one that was in service is a rare opportunity. The exhibit surrounding it is
 free so no need to pay to go a second time but going once is a must.
 
-
 # Renwick Gallery - Washington, DC
 
 I'm not sure if this counts as a sleeper pick or not? A couple people recommended it to me but it didn't
@@ -137,8 +133,9 @@ come across my radar at all on online searches.
 
 This seems to be the Smithsonian's place to put contemporary art. It's quite small - no more than 10
 galleries across two floors - but that makes the curation shine all the more. My friend and I spent a
-decent amount of time trying to figure out how a few of the wooden things were made. [The room-size display](https://americanart.si.edu/exhibitions/echelman) by Janet Echelman was the obvious highlight but everything was great.
-
+decent amount of time trying to figure out how a few of the wooden things were made.
+[The room-size display](https://americanart.si.edu/exhibitions/echelman) by Janet Echelman was the
+obvious highlight but everything was great.
 
 # Mani Bhavan Gandhi Sangrahalaya - Mumbai, India
 
@@ -158,16 +155,21 @@ a clip of Refik Anadol's AI hallucinations but they do not seem to be publicly a
 
 Their design store is fine but overhyped. Probably had more value pre-internet when it was harder to find
 pretty and cool objects.
+
 # Museum of Natural History - Washington, DC
 
-Dinosaurs are cool, the Hope Diamond is worth seeing, everything else is pretty meh. I was hoping the exhibit on Africa would be interesting but it was not. Even the dinosaurs were presented worse than I would have liked.
+Dinosaurs are cool, the Hope Diamond is worth seeing, everything else is pretty meh. I was hoping the
+exhibit on Africa would be interesting but it was not. Even the dinosaurs were presented worse than I
+would have liked.
 
-The ranking of this below Field Museum is mostly driven by the ways in which the Field Museum isn't a natural history museum, specifically the Egyptian and African exhibits. As a natural history museum, the Museum of Natural History is better.
+The ranking of this below Field Museum is mostly driven by the ways in which the Field Museum isn't a
+natural history museum, specifically the Egyptian and African exhibits. As a natural history museum, the
+Museum of Natural History is better.
 
 # The Museum of Flight, Seattle, Washington
 
-One of the best air and space museums in the country (the Smithsonians' are widely regarded as better), the
-proximity to Boeing makes this place incredible. Most anything Boeing has built, they have one.
+One of the best air and space museums in the country (the Smithsonians' are widely regarded as better),
+the proximity to Boeing makes this place incredible. Most anything Boeing has built, they have one.
 Highlights include a space shuttle and a 747.
 
 Great place to take WW2 buffs/men.
@@ -190,11 +192,14 @@ advanced would have looked like.
 
 # Museum of American History - Washington, DC
 
-Overrated for adults. The Star-Spangled Banner is great - and something most Americans should strive to see - as is the exhibit around it. A few other exhibits I enjoyed:
+Overrated for adults. The Star-Spangled Banner is great - and something most Americans should strive to
+see - as is the exhibit around it. A few other exhibits I enjoyed:
 
-- A display of a bunch of currency (mostly American, some foreign). I enjoyed this more than I would have because I've seen a similar exhibit in Mumbai and it was fun to contrast.
-- An exhibit of electricity and other heavy-industry tools. It was elucidating to see the development of them, how American-driven that was, and then despair that China entirely dominates this sort of industry today.
-
+- A display of a bunch of currency (mostly American, some foreign). I enjoyed this more than I would have
+  because I've seen a similar exhibit in Mumbai and it was fun to contrast.
+- An exhibit of electricity and other heavy-industry tools. It was elucidating to see the development of
+  them, how American-driven that was, and then despair that China entirely dominates this sort of
+  industry today.
 
 # Keralam - Museum of History and Heritage - Thiruvananthapuram, India
 
@@ -310,5 +315,5 @@ I've been to these but have exactly zero memories so who knows
 
 [^1]:
 
-  Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest
-  but you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
+Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest but
+you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
