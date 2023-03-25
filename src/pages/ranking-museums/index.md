@@ -321,9 +321,7 @@ I've been to these but have exactly zero memories so who knows
 - International Spy Museum
 - Newseum
 
-[^1]:
-
-Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest but
+[^1]: Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest but
 you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
 
 [^2]: I hesitate to call it a lie because I don't want to ascribe intent but, honestly, for people as educated as working in a museum implies, they could have easily found the truth.
