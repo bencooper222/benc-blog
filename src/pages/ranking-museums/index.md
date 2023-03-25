@@ -249,10 +249,20 @@ underrepresented, probably due to their usually-feminine origins) and the histor
 This place probably isn't for me but I was not super impressed. I guess learning about Nirvana and some
 old sci-fi movies is cool.
 
+# Burke Museum - Seattle, Washington
+
+If there existed a pill that rendered a person temporarily illiterate, I would advise taking it before going into this museum. The curatorial impulses and the collection are good but the politics of the people who work at this place get in the way. There was a big sign in the lobby that recommended masks to "protect our young and vulnerable". The untruth[^2] that COVID affects the young isn't a huge deal in itself but it's a pretty bad signal when you go to a place to learn things and one of the first things you see is based on an untrue premise. There was also a sign declaring all museums as colonialist enterprises. That certainly has been the case with many - not all - museums but if you believe that... why do you work at a museum? 
+
+The indigenous artifacts they have are interesting - and I like how they stress the technology of indigenous peoples instead of portraying them as savages (as was/is often done in America) or as in-tune-with-nature-Pocahontas-types (as modern liberals often do). I particularly enjoyed seeing some of the boats that Pacific Islanders used to colonize the oceans, as well as the way they weaved the sails.
+
+The natural history parts of the museum are fine and I don't think you'll find better in Seattle but that's more of a criticism of Seattle than praise of the Burke. I would have enjoyed them as a kid but tastes change. Personally, I find it sad to see stuffed animals.
+
+This place is probably worth a couple hours of your time but go in with your expectations set. The cafe is great though - it serves Native American flatbread tacos (a food I haven't seen elsewhere) and is generally high quality.
+
 # Museum of History and Industry (MOHAI) - Seattle, Washington
 
 The Pacific Northwest became interesting in 1916 when Boeing was founded; most everything else is a
-prequel. MOHAI does not prioritize accgiordingly.
+prequel. MOHAI does not prioritize accordingly; more industry, less history please!
 
 # \*Frist Art Museuem - Nashville, Tennessee
 
@@ -317,3 +327,5 @@ I've been to these but have exactly zero memories so who knows
 
 Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest but
 you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
+
+[^2]: I hesitate to call it a lie because I don't want to ascribe intent but, honestly, for people as educated as working in a museum implies, they could have easily found the truth.
