@@ -20,7 +20,7 @@ planetariums or similar
 
 It's hard to overstate how good this museum is. It does have the advantage of covering a subject that the
 West (sadly) mostly ignores but the sheer quantity of artifacts is staggering. It contains the Aztec
-Sunstone (yes, the one you're thinking of) as well as original burials from Teotihuacan (the city that
+Sunstone (yes, the one you're thinking of) as well as original burials from Tenochtitlan (the city that
 preceded CDMX before Cortés razed it). I deeply regret not reading
 [this](https://www.amazon.com/Fire-Blood-T-R-Fehrenbach/dp/0306806282) book before going but it was still
 an incredible experience.
