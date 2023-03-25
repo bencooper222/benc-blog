@@ -316,9 +316,7 @@ is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
 
 I've been to these but have exactly zero memories so who knows
 
-- Smithsonian American History
 - Smithsonian Air and Space
-- Smithsonian Natural History
 - National Holocaust Museum
 - International Spy Museum
 - Newseum
