@@ -14,7 +14,7 @@ museum and then progressing too slowly: they're important to who I am!
 
 As follows is my ranking of the museums that I've been to, in order. If it has an \* near it, I've been
 to it but not recently enough to be confident in my ranking. I'm not counting aquariums but I'm counting
-planetariums or similar
+planetariums or similar.
 
 # Museum of Anthropology - Mexico City, Mexico
 
