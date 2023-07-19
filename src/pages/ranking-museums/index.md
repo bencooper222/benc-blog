@@ -25,10 +25,10 @@ preceded CDMX before Cortés razed it). I deeply regret not reading
 [this](https://www.amazon.com/Fire-Blood-T-R-Fehrenbach/dp/0306806282) book before going but it was still
 an incredible experience.
 
-It also has a cool looking, Changi-style (or perhaps SIN is CDMX-Museum-of-Anthropology-style?) outdoor
+It also has a cool-looking, Changi-style (or perhaps SIN is CDMX-Museum-of-Anthropology-style?) outdoor
 waterfall for some reason.
 
-Come prepared with Google translate for the labels and to deal with irritating guards - they don't like
+Come prepared with Google translate for the labels and to deal with irritating guards: they don't like
 Americans.
 
 # The Met - New York City, New York
@@ -38,7 +38,7 @@ MoMA over The Met. I spent over 4 hours in here and I think covered about half t
 exhibits were swoon-worthy (I spent at least 15 minutes just staring at the collection of scarabs
 steatite scarabs).
 
-The sheer amount of space the Met has available really shines - they just fucking took a Frank Llyod
+The sheer amount of space the Met has available is just unfair - they just fucking took a Frank Llyod
 Wright build and dropped it in the middle of Manhattan[^1]. They also have plenty of open atriums that
 give the artifacts physical space to shine.
 
@@ -84,11 +84,11 @@ their examples of different techniques across the world did a good job showing t
   much I would suck as a weaver
 - their special exhibit (till July 1, 2023) on Islamic carpets and shawls was a personal thrill for me. I
   also learned that a carpet salesman in New Delhi in 2007 probably scammed my family.
-- on their top floor, they had a floor length display of suspended thin cords, at a density such that it
+- on their top floor, they had a floor-length display of suspended thin cords, at a density such that it
   was legitimately disorienting. If you must see a picture to persuade yourself to go, google "Anne
   Lindberg: what color is divine light?" but if you can take me at my word, I think you'll enjoy the
   display more without seeing a picture beforehand.
-- they had a quipu (the fabric based recording method the Incas used to quite successfully maintain a
+- they had a quipu (the fabric-based recording method the Incas used to quite successfully maintain a
   state before the Eurasian technology of paper came to the new world)
 
 # Udvar-Hazy Air and Space Museum - Washington, DC
@@ -96,7 +96,7 @@ their examples of different techniques across the world did a good job showing t
 **This is not the Air and Space Museum you are thinking of!**
 
 America is very lucky that Mr. Udvar-Hazy decided to leave Hungary and come here. The first Air and Space
-Museum on the National Mall is already a goddamn delight (it's not ranked because I don't remember
+museum on the National Mall is already a goddamn delight (it's not ranked because I don't remember
 specifics, just good vibes) and this is just more of that. It's less curated than the original because
 its selling point is quantity. Aircraft of every vintage you can think of, from every war (including an
 example of balloon tech from the civil war) you can think of, and from other countries too: they have
@@ -117,7 +117,7 @@ Science and Industry has one you can walk into so it didn't excite me as much.
 
 # The Museum of Science and Industry (MSI) - Chicago, Illinois
 
-The Field Museum is objectively better but I have a soft spot for this place. As a kid it drove my
+The Field Museum is objectively better but I have a soft spot for this place. As a child it drove my
 interest in math and science and the demonstrations are no less cool as an adult.
 
 If you can, go around Christmas - they have a big ass tree that's very pretty.
@@ -128,7 +128,7 @@ free so no need to pay to go a second time but going once is a must.
 
 # Renwick Gallery - Washington, DC
 
-I'm not sure if this counts as a sleeper pick or not? A couple people recommended it to me but it didn't
+I'm not sure if this counts as a sleeper pick or not? A few people recommended it to me but it didn't
 come across my radar at all on online searches.
 
 This seems to be the Smithsonian's place to put contemporary art. It's quite small - no more than 10
@@ -139,14 +139,14 @@ obvious highlight but everything was great.
 
 # Mani Bhavan Gandhi Sangrahalaya - Mumbai, India
 
-This was Gandhi's Mumbai headquarters. It has many of his personal artifacts and there are scholars
+This was Gandhi's Mumbai headquarters. It has many of his personal possessions and there are scholars
 visibly working in it. Well worth the time and nominal fee.
 
 # Museum of Modern Art (MoMA) - New York City, New York
 
 I am not the best at appreciating art so this probably should be ranked higher.
 
-I enjoyed many of the contemporary artists they had on display and had the confused indifference to the
+I enjoyed many of the contemporary artists they had on display and had a confused indifference to the
 rest (plus or minus a few famous pieces, _Starry Night_ is _Starry Night_ no matter how ignorant you are)
 that I unfortunately usually do with art.
 
@@ -176,9 +176,9 @@ Great place to take WW2 buffs/men.
 
 # Portland Art Museum - Portland, Oregon
 
-This museum is considerably better than its counterpart north in Seattle. The contemporary art is the
-good type instead of the insane type (the coolest: a picture that looks different with the naked eye
-versus a camera) but the absolute highlight is the collection of Japanese landscape painting including a
+This museum is considerably better than its counterpart north in Seattle. Their contemporary art is the
+good type instead of the insane type (the coolest: a picture that looks different to the naked eye
+versus a camera) but the absolute highlight is the collection of Japanese landscape paintings including a
 print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version
 depicting Chicago:
 
@@ -186,12 +186,12 @@ depicting Chicago:
 
 # Seattle Asian Art Museum - Seattle, Washington
 
-Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
+Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself.
 Their contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
 traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
 taste.
 
-The South Asian artifacts they have are lovely.
+The few South Asian artifacts they have are lovely.
 
 # Cahokia Museum - Collinsville, IL (next to St. Louis)
 
@@ -214,7 +214,7 @@ see - as is the exhibit around it. A few other exhibits I enjoyed:
 # Keralam - Museum of History and Heritage - Thiruvananthapuram, India
 
 You have to be interested in the subject matter to enjoy this museum (although what are you doing in
-Trivandrum if you're not interested in Kerala??) because the curation is the typical low quality of
+Trivandrum if you're not interested in Kerala??) because the curation is the typically low quality of
 Indian museums. They have some cool stuff though and seem to be able to take advantage of the fact that
 the British didn't seem to care enough to steal their stuff.
 
@@ -228,22 +228,22 @@ are cool.
 
 # Nordic Museum - Seattle, Washington
 
-It's hard to not enjoy a place so clearly obsessed with its subject material. It definitely exaggerates
+It's hard to not enjoy a place so clearly obsessed with its subject material. It exaggerates
 in places but... come on, you're not going to ever find another museum that goes so into Nordic-Americans
 and their history. Check their special exhibit, you might get lucky - my friend got in during an IKEA
-exhibit, I got in during a loan from Sweden's Nationalmuseum.
+exhibit, on my first visit I got in during a loan from Sweden's Nationalmuseum, and for my second visit I got in on a special exhibit from the lead of Sigur Rós that was basically a sound bath.
 
-# \*Adler Planetariaum - Chicago, Illinois
+# \*Adler Planetarium - Chicago, Illinois
 
 Maybe I'm being unfair but I don't recall this having anything you couldn't easily experience online. The
-value here is in being put into a space-mood and catching a planetariums how, not in the exhibits.
+value here is in being put into a space-mood, not really in the exhibits.
 
 # Prince of Wales Museum - Mumbai, India
 
 As with many things in Mumbai, nationalistic local governments have officially named it after some
 Marathi ruler that no one except them cares about instead of retaining the original British name that
 everyone uses anyways. The actual name is Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (Sangrahalaya
-means museum) and congrats to you if you remember that.
+means museum) so congratulations to you if you remember that.
 
 This place is not great, at least in comparison to expectations. The curation is bad, the artifacts are
 boring, and the guards will probably try to scam you on the ticket price. I will very reluctantly say it
@@ -256,7 +256,7 @@ underrepresented, probably due to their usually-feminine origins) and the histor
 
 # Seattle Art Museum - Seattle, Washington
 
-Very underwhelming. The contemporary art is the crazy type (there was an exhibit that asked people to
+Very underwhelming. The contemporary art here is the crazy type (there was an exhibit that asked people to
 just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note this
 is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as was
 the Mesoamerican art.
@@ -268,7 +268,7 @@ recommend this museum if they have a good temporary exhibit.
 # Museum of Popular Culture (MoPOP) - Seattle, Washington
 
 This place probably isn't for me but I was not super impressed. I guess learning about Nirvana and some
-old sci-fi movies is cool.
+old sci-fi movies was cool.
 
 # Burke Museum - Seattle, Washington
 
@@ -296,14 +296,14 @@ generally high quality.
 
 # Museum of History and Industry (MOHAI) - Seattle, Washington
 
-The Pacific Northwest became interesting in 1916 when Boeing was founded; most everything else is a
+The Pacific Northwest became interesting in 1916 when Boeing was founde; most everything else is a
 prequel. MOHAI does not prioritize accordingly; more industry, less history please!
 
 # \*Frist Art Museuem - Nashville, Tennessee
 
-My experience here is coming on a university event as an 18-year-old, looking at some cool antique cars
+My experience here is coming as part of a university event as an 18-year-old, looking at some cool antique cars
 (special exhibit) and a few paintings and then trying to leave at which point I was not allowed to leave
-and was instead locked instead a building I did not want to be in for an additional hour. Go Commodores!
+and was instead locked inside a building I did not want to be in for an additional hour. Go Commodores!
 
 ## Museums I want to go to
 
@@ -328,13 +328,13 @@ and was instead locked instead a building I did not want to be in for an additio
 
 ## St. Louis (STL) City Museum
 
-This is basically a children's museum for adults and it's incredibly fun. I barely have to recommend this
+This is a children's museum for adults and it's incredibly fun. I barely have to recommend this
 because if you're visiting St. Louis, you'll definitely go.
 
 ## Chicago Children's Museum
 
 I have incredibly fond memories of my mom dealing with me and my brother misbehaving on the blue line to
-take us here only to deal with us misbehave there. I hope to go back someday with children of my own.
+take us here only to deal with us misbehaving there. I hope to go back someday with children of my own.
 
 ## The House on the Rock - Spring Green, Wisconsin
 
@@ -343,7 +343,7 @@ Museum is and then think that but on cocaine.
 
 ## Pacific Science Center - Seattle, Washington
 
-It's closer to a children's museum than a true museum which is totally fine. It's quite good for what it
+It's closer to a children's museum than a true museum which is fine but not for me. It's quite good for what it
 is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
 
 # Unranked
@@ -357,7 +357,7 @@ I've been to these but have exactly zero memories so who knows
 
 [^1]:
 
-  Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest
+  Admittedly, you can see plenty of better examples of his work if you're willing to road-trip the Midwest
   but
 
 you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
