@@ -182,7 +182,7 @@ versus a camera) but the absolute highlight is the collection of Japanese landsc
 print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version
 depicting Chicago:
 
-![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](https://shared.benc.io/in_the_style_of_utagawa_hiroshige_a_quiet_snowy_nig_7576a186-400e-4507-acd4-8ec3148b5ec1.png)
+![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](https://shared.benc.io/in_the_style_of_utagawa_hiroshige_a_quiet_snowy_nig_7576a186-400e-4507-acd4-8ec3148b5ec1-min.png)
 
 # Seattle Asian Art Museum - Seattle, Washington
 
