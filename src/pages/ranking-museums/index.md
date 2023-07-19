@@ -174,7 +174,12 @@ Highlights include a space shuttle and a 747.
 
 Great place to take WW2 buffs/men.
 
-# Seattle Asian Art Museum
+# Portland Art Museum - Portland, Oregon
+
+This museum is considerably better than its counterpart north in Seattle. The contemporary art is the good type instead of the insane type (the coolest: a picture that looks different with the naked eye versus a camera) but the absolute highlight is the collection of Japanese landscape painting including a print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version depicting Chicago.
+
+![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](./ranking-museums/chicago-midjourney.png)
+# Seattle Asian Art Museum -  Seattle, Washington
 
 Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
 Their contemporary art is the standout in my opinion - don't miss the Yang Yongliang exhibit - he blends
@@ -244,6 +249,14 @@ but it does not have the best tourist attractions.
 The highlights for me were the (I think temporary?) exhibit on Indian textiles (which are usually
 underrepresented, probably due to their usually-feminine origins) and the history of Indian currency.
 
+
+# Seattle Art Museum - Seattle, Washington
+
+Very underwhelming. The contemporary art is the crazy type (there was an exhibit that asked people to just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note this is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as was the Mesoamerican art.
+
+The highlight that is unfortunately not there anymore. It was a temporary exhibit on [Ikat](https://en.wikipedia.org/wiki/Ikat), a fabric dyeing technique. I suppose I can contingently recommend this museum if they have a good temporary exhibit.
+
+
 # Museum of Popular Culture (MoPOP) - Seattle, Washington
 
 This place probably isn't for me but I was not super impressed. I guess learning about Nirvana and some
@@ -287,7 +300,6 @@ and was instead locked instead a building I did not want to be in for an additio
   of visiting Egypt is awful)
 - National Museum - New Delhi, India (Indian museums tend to have bad curation but I'm hoping the quality
   of the underlying topic bails them out)
-- Seattle Art Museum - I literally work in the same building as this.
 - Museo Textil de Oaxaca
 
 # Places that call themselves museums but come on
