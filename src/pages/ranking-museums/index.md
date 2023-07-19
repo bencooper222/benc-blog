@@ -182,7 +182,7 @@ This museum is considerably better than its counterpart north in Seattle. The co
 # Seattle Asian Art Museum -  Seattle, Washington
 
 Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
-Their contemporary art is the standout in my opinion - don't miss the Yang Yongliang exhibit - he blends
+Their contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
 traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
 taste.
 
