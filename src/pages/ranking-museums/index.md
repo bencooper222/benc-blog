@@ -44,8 +44,8 @@ give the artifacts physical space to shine.
 
 They had one exhibit - that seemed temporary - that paired an Egyptian artifact with another artifact
 from the continent that represented the same motif. I thought it was a brilliant way of bringing
-non-Egyptian African cultures to the fore by linking them to a culture that is universally admired. It doesn't
-hurt that the Met has access to some of the most incredible artifacts of Egypt.
+non-Egyptian African cultures to the fore by linking them to a culture that is universally admired. It
+doesn't hurt that the Met has access to some of the most incredible artifacts of Egypt.
 
 Besides that, I quite enjoyed the exhibit on British art. We rarely get to examine English culture in a
 vacuum (because they insisted on pressing it onto... everywhere) but this did as good a job as you could.
@@ -176,10 +176,15 @@ Great place to take WW2 buffs/men.
 
 # Portland Art Museum - Portland, Oregon
 
-This museum is considerably better than its counterpart north in Seattle. The contemporary art is the good type instead of the insane type (the coolest: a picture that looks different with the naked eye versus a camera) but the absolute highlight is the collection of Japanese landscape painting including a print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version depicting Chicago.
+This museum is considerably better than its counterpart north in Seattle. The contemporary art is the
+good type instead of the insane type (the coolest: a picture that looks different with the naked eye
+versus a camera) but the absolute highlight is the collection of Japanese landscape painting including a
+print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version
+depicting Chicago:
 
-![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](./chicago-midjourney.png)
-# Seattle Asian Art Museum -  Seattle, Washington
+![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](https://shared.benc.io/in_the_style_of_utagawa_hiroshige_a_quiet_snowy_nig_7576a186-400e-4507-acd4-8ec3148b5ec1.png)
+
+# Seattle Asian Art Museum - Seattle, Washington
 
 Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
 Their contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
@@ -191,9 +196,9 @@ The South Asian artifacts they have are lovely.
 # Cahokia Museum - Collinsville, IL (next to St. Louis)
 
 Cahokia is criminally underhyped - there are not many places you will see evidence pre-Colombian North
-American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier than
-they did - it would have been interesting to see what a culture totally foreign to Eurasia but just as
-advanced would have looked like.
+American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier
+than they did - it would have been interesting to see what a culture totally foreign to Eurasia but just
+as advanced would have looked like.
 
 # Museum of American History - Washington, DC
 
@@ -249,13 +254,16 @@ but it does not have the best tourist attractions.
 The highlights for me were the (I think temporary?) exhibit on Indian textiles (which are usually
 underrepresented, probably due to their usually-feminine origins) and the history of Indian currency.
 
-
 # Seattle Art Museum - Seattle, Washington
 
-Very underwhelming. The contemporary art is the crazy type (there was an exhibit that asked people to just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note this is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as was the Mesoamerican art.
+Very underwhelming. The contemporary art is the crazy type (there was an exhibit that asked people to
+just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note this
+is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as was
+the Mesoamerican art.
 
-The highlight that is unfortunately not there anymore. It was a temporary exhibit on [Ikat](https://en.wikipedia.org/wiki/Ikat), a fabric dyeing technique. I suppose I can contingently recommend this museum if they have a good temporary exhibit.
-
+The highlight that is unfortunately not there anymore. It was a temporary exhibit on
+[Ikat](https://en.wikipedia.org/wiki/Ikat), a fabric dyeing technique. I suppose I can contingently
+recommend this museum if they have a good temporary exhibit.
 
 # Museum of Popular Culture (MoPOP) - Seattle, Washington
 
@@ -264,13 +272,27 @@ old sci-fi movies is cool.
 
 # Burke Museum - Seattle, Washington
 
-If there existed a pill that rendered a person temporarily illiterate, I would advise taking it before going into this museum. The curatorial impulses and the collection are good but the politics of the people who work at this place get in the way. There was a big sign in the lobby that recommended masks to "protect our young and vulnerable". The untruth[^2] that COVID affects the young isn't a huge deal in itself but it's a pretty bad signal when you go to a place to learn things and one of the first things you see is based on an untrue premise. There was also a sign declaring all museums as colonialist enterprises. That certainly has been the case with many - not all - museums but if you believe that... why do you work at a museum? 
+If there existed a pill that rendered a person temporarily illiterate, I would advise taking it before
+going into this museum. The curatorial impulses and the collection are good but the politics of the
+people who work at this place get in the way. There was a big sign in the lobby that recommended masks to
+"protect our young and vulnerable". The untruth[^2] that COVID affects the young isn't a huge deal in
+itself but it's a pretty bad signal when you go to a place to learn things and one of the first things
+you see is based on an untrue premise. There was also a sign declaring all museums as colonialist
+enterprises. That certainly has been the case with many - not all - museums but if you believe that...
+why do you work at a museum?
 
-The indigenous artifacts they have are interesting - and I like how they stress the technology of indigenous peoples instead of portraying them as savages (as was/is often done in America) or as in-tune-with-nature-Pocahontas-types (as modern liberals often do). I particularly enjoyed seeing some of the boats that Pacific Islanders used to colonize the oceans, as well as the way they weaved the sails.
+The indigenous artifacts they have are interesting - and I like how they stress the technology of
+indigenous peoples instead of portraying them as savages (as was/is often done in America) or as
+in-tune-with-nature-Pocahontas-types (as modern liberals often do). I particularly enjoyed seeing some of
+the boats that Pacific Islanders used to colonize the oceans, as well as the way they weaved the sails.
 
-The natural history parts of the museum are fine and I don't think you'll find better in Seattle but that's more of a criticism of Seattle than praise of the Burke. I would have enjoyed them as a kid but tastes change. Personally, I find it sad to see stuffed animals.
+The natural history parts of the museum are fine and I don't think you'll find better in Seattle but
+that's more of a criticism of Seattle than praise of the Burke. I would have enjoyed them as a kid but
+tastes change. Personally, I find it sad to see stuffed animals.
 
-This place is probably worth a couple hours of your time but go in with your expectations set. The cafe is great though - it serves Native American flatbread tacos (a food I haven't seen elsewhere) and is generally high quality.
+This place is probably worth a couple hours of your time but go in with your expectations set. The cafe
+is great though - it serves Native American flatbread tacos (a food I haven't seen elsewhere) and is
+generally high quality.
 
 # Museum of History and Industry (MOHAI) - Seattle, Washington
 
@@ -333,7 +355,14 @@ I've been to these but have exactly zero memories so who knows
 - International Spy Museum
 - Newseum
 
-[^1]: Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest but
+[^1]:
+
+  Admittedly, you can see plenty better examples of his work if you're willing to road-trip the Midwest
+  but
+
 you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
 
-[^2]: I hesitate to call it a lie because I don't want to ascribe intent but, honestly, for people as educated as working in a museum implies, they could have easily found the truth.
+[^2]:
+
+  I hesitate to call it a lie because I don't want to ascribe intent but, honestly, for people as
+  educated as working in a museum implies, they could have easily found the truth.
