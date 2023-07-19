@@ -109,7 +109,7 @@ My highlights:
   disconcerting
 - The _Enola Gay_ - the B-2 that dropped The Bomb on Hiroshima - is there. I don't quite know how to
   describe how I felt looking at it.
-- The _Discovery_ space shuttle is there which extended by guilt of owning the LEGO set for many months
+- The _Discovery_ space shuttle is there which extended my guilt of owning the LEGO set for many months
   and having not started it.
 
 Many people there seemed to enjoy looking at the Boeing 707 (well, a 707 prototype). The Museum of
