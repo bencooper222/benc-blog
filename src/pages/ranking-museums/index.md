@@ -191,7 +191,7 @@ The South Asian artifacts they have are lovely.
 # Cahokia Museum - Collinsville, IL (next to St. Louis)
 
 Cahokia is criminally underhyped - there are not many places you will see evidence pre-Colombian North
-American urbanism. I deeply wish the Americas had developed a useful corn and agriculture earlier than
+American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier than
 they did - it would have been interesting to see what a culture totally foreign to Eurasia but just as
 advanced would have looked like.
 
