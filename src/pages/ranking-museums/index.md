@@ -178,7 +178,7 @@ Great place to take WW2 buffs/men.
 
 This museum is considerably better than its counterpart north in Seattle. The contemporary art is the good type instead of the insane type (the coolest: a picture that looks different with the naked eye versus a camera) but the absolute highlight is the collection of Japanese landscape painting including a print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version depicting Chicago.
 
-![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](./ranking-museums/chicago-midjourney.png)
+![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](./chicago-midjourney.png)
 # Seattle Asian Art Museum -  Seattle, Washington
 
 Per the name, this museum mostly focused on East Asian art but it does not limit itself by time period.
