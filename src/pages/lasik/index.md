@@ -93,7 +93,7 @@ people find it most affordable to do are very different. LASIK makes sense to do
 vision stops changing. It's a one-time investment that has a relatively fixed deprecation date (the
 patient's 40s). The squares out to the most logical time to perform LASIK as most people's 20s.
 
-I don't know if you, the reader, have seen the news lately but young people are not doing so hot
+I don't know if you, dear reader, have seen the news lately but young people are not doing so hot
 economically right now. There's a lot of reasons why [^4] but the point is that most young people would
 probably struggle to meet a
 [\$400 expense](https://www.federalreserve.gov/publications/files/2018-report-economic-well-being-us-households-201905.pdf),
