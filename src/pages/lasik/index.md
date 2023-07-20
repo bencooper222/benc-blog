@@ -56,7 +56,7 @@ should have expected more changes to my life than I did.
 ## The economics are fucked: the petty complaint
 
 Of course, it wouldn't be the American medical system if extraordinary, almost mythological science
-wasn't backed up by an economic model of extraordinary stupidity that benefits nobody except a few
+wasn't backed up by an economic model of incredible stupidity that benefits nobody except a few
 monopolistic companies.
 
 I paid $4,000 for LASIK. It's usually $5,000 (they had a sale) but that's also because I went to a place
