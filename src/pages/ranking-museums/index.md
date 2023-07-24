@@ -356,11 +356,9 @@ I've been to these but have exactly zero memories so who knows
 - Newseum
 
 [^1]:
-
+  
   Admittedly, you can see plenty of better examples of his work if you're willing to road-trip the Midwest
-  but
-
-you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
+  but you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
 
 [^2]:
 
