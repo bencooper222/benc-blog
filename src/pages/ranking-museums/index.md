@@ -261,6 +261,12 @@ special exhibit from the lead of Sigur Rós that was basically a sound bath.
 Maybe I'm being unfair but I don't recall this having anything you couldn't easily experience online. The
 value here is in being put into a space-mood, not really in the exhibits.
 
+# Toshugu Museum - Nikko, Japan
+
+If you're at this museum, you've also done the shrine which is awesome. The museum is very cheap and very
+fast and it has a few artifacts from Tokugawa himself, including his armor. It also includes a hilarious
+anime that glosses over him murdering an 8 year old but, you know.
+
 # Prince of Wales Museum - Mumbai, India
 
 As with many things in Mumbai, nationalistic local governments have officially named it after some
@@ -369,6 +375,12 @@ Museum is and then think that but on cocaine.
 
 It's closer to a children's museum than a true museum which is fine but not for me. It's quite good for
 what it is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
+
+## Cup Noodles Museum - Yokahama, Japan
+
+I suppose this is technically a museum but come on, that's not a real subject. A ton of fun though, come
+prepared with the app so you can listen to the translation of the extremly over-the-top documentary where
+they absolutely gloss over the creator ruthlessly exploiting his patent for profit.
 
 # Unranked
 
