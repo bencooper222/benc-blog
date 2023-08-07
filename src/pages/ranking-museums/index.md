@@ -1,8 +1,8 @@
 ---
-title:
-  My extremely-definitive-inarguable-perfectly-exact-totally-flawless-above-reproach ranking of museums
+title: My ranking of museums
 date: '2023-02-25'
-spoiler: My ranking of museums that I've been to.
+spoiler:
+  My extremely-definitive-inarguable-perfectly-exact-totally-flawless-above-reproach ranking of museums
 ---
 
 I love museums. The main reason my parents took me downtown (Chicago) as a kid was to go to museums and
@@ -126,6 +126,19 @@ If you can, go around Christmas - they have a big ass tree that's very pretty.
 lifetime and to go inside one that was in service is a rare opportunity. The exhibit surrounding it is
 free so no need to pay to go a second time but going once is a must.
 
+# Tokyo National Museum - Tokyo, Japan
+
+There is zero excuse for this museum to not be in the top three. Japan has been conquered by culturally
+extractive Europeans exactly zero times and therefore the country has retained its artifacts. There are
+legitimately stunning pieces in here, including evidence of very old trade with China and so. many.
+statues. of. Buddha. However, it's all presented in a rather boring and uncreative way. The best
+presented exhibit here was the visiting exhibit from the Mexico City Museum of Anthropology (see above)
+and, given the rest of the museum, I wholly credit the Mexicans for that. Frankly, based on Japan and
+India, I'm beginning to think that museum curation is a mostly Western skill.
+
+All that said, the underlying quality of the collection and the subject makes this a must-visit if you're
+in Tokyo.
+
 # Renwick Gallery - Washington, DC
 
 I'm not sure if this counts as a sleeper pick or not? A few people recommended it to me but it didn't
@@ -177,21 +190,12 @@ Great place to take WW2 buffs/men.
 # Portland Art Museum - Portland, Oregon
 
 This museum is considerably better than its counterpart north in Seattle. Their contemporary art is the
-good type instead of the insane type (the coolest: a picture that looks different to the naked eye
-versus a camera) but the absolute highlight is the collection of Japanese landscape paintings including a
-print of the Great Wave. I spent so much time in that room and later used Midjourney to create a version
+good type instead of the insane type (the coolest: a picture that looks different to the naked eye versus
+a camera) but the absolute highlight is the collection of Japanese landscape paintings including a print
+of the Great Wave. I spent so much time in that room and later used Midjourney to create a version
 depicting Chicago:
 
 ![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](https://shared.benc.io/in_the_style_of_utagawa_hiroshige_a_quiet_snowy_nig_7576a186-400e-4507-acd4-8ec3148b5ec1-min.png)
-
-# Seattle Asian Art Museum - Seattle, Washington
-
-Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself.
-Their contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
-traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
-taste.
-
-The few South Asian artifacts they have are lovely.
 
 # Cahokia Museum - Collinsville, IL (next to St. Louis)
 
@@ -199,6 +203,24 @@ Cahokia is criminally underhyped - there are not many places you will see eviden
 American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier
 than they did - it would have been interesting to see what a culture totally foreign to Eurasia but just
 as advanced would have looked like.
+
+# Nezu Museum - Tokyo, Japan
+
+This is a rather small museum in the Aoyama neighborhood. Unlike the Tokyo National Museum, the curation
+here is average, not actively bad. I wouldn't call this a must-do based on the artifacts but they are
+interesting and in-depth: this museum has a large collection of artifacts in specific subjects (like
+Japanese Koh masks) rather than a collection that spans many subjects. Half the museum property is also a
+lovely contemplative garden with some Buddhist statues dispersed throughout. By no means a must-do but a
+good place to relax for a bit.
+
+# Seattle Asian Art Museum - Seattle, Washington
+
+Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself. Their
+contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
+traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
+taste.
+
+The few South Asian artifacts they have are lovely.
 
 # Museum of American History - Washington, DC
 
@@ -228,15 +250,22 @@ are cool.
 
 # Nordic Museum - Seattle, Washington
 
-It's hard to not enjoy a place so clearly obsessed with its subject material. It exaggerates
-in places but... come on, you're not going to ever find another museum that goes so into Nordic-Americans
-and their history. Check their special exhibit, you might get lucky - my friend got in during an IKEA
-exhibit, on my first visit I got in during a loan from Sweden's Nationalmuseum, and for my second visit I got in on a special exhibit from the lead of Sigur Rós that was basically a sound bath.
+It's hard to not enjoy a place so clearly obsessed with its subject material. It exaggerates in places
+but... come on, you're not going to ever find another museum that goes so into Nordic-Americans and their
+history. Check their special exhibit, you might get lucky - my friend got in during an IKEA exhibit, on
+my first visit I got in during a loan from Sweden's Nationalmuseum, and for my second visit I got in on a
+special exhibit from the lead of Sigur Rós that was basically a sound bath.
 
 # \*Adler Planetarium - Chicago, Illinois
 
 Maybe I'm being unfair but I don't recall this having anything you couldn't easily experience online. The
 value here is in being put into a space-mood, not really in the exhibits.
+
+# Toshugu Museum - Nikko, Japan
+
+If you're at this museum, you've also done the shrine which is awesome. The museum is very cheap and very
+fast and it has a few artifacts from Tokugawa himself, including his armor. It also includes a hilarious
+anime that glosses over him murdering an 8 year old but, you know.
 
 # Prince of Wales Museum - Mumbai, India
 
@@ -256,10 +285,10 @@ underrepresented, probably due to their usually-feminine origins) and the histor
 
 # Seattle Art Museum - Seattle, Washington
 
-Very underwhelming. The contemporary art here is the crazy type (there was an exhibit that asked people to
-just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note this
-is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as was
-the Mesoamerican art.
+Very underwhelming. The contemporary art here is the crazy type (there was an exhibit that asked people
+to just scream which was oh-so-joyful to hear while looking at art). The Asian art there was cool (note
+this is the same organization as the Seattle Asian Art Museum so they are splitting their collection) as
+was the Mesoamerican art.
 
 The highlight that is unfortunately not there anymore. It was a temporary exhibit on
 [Ikat](https://en.wikipedia.org/wiki/Ikat), a fabric dyeing technique. I suppose I can contingently
@@ -301,9 +330,10 @@ prequel. MOHAI does not prioritize accordingly; more industry, less history plea
 
 # \*Frist Art Museuem - Nashville, Tennessee
 
-My experience here is coming as part of a university event as an 18-year-old, looking at some cool antique cars
-(special exhibit) and a few paintings and then trying to leave at which point I was not allowed to leave
-and was instead locked inside a building I did not want to be in for an additional hour. Go Commodores!
+My experience here is coming as part of a university event as an 18-year-old, looking at some cool
+antique cars (special exhibit) and a few paintings and then trying to leave at which point I was not
+allowed to leave and was instead locked inside a building I did not want to be in for an additional hour.
+Go Commodores!
 
 ## Museums I want to go to
 
@@ -328,8 +358,8 @@ and was instead locked inside a building I did not want to be in for an addition
 
 ## St. Louis (STL) City Museum
 
-This is a children's museum for adults and it's incredibly fun. I barely have to recommend this
-because if you're visiting St. Louis, you'll definitely go.
+This is a children's museum for adults and it's incredibly fun. I barely have to recommend this because
+if you're visiting St. Louis, you'll definitely go.
 
 ## Chicago Children's Museum
 
@@ -343,8 +373,14 @@ Museum is and then think that but on cocaine.
 
 ## Pacific Science Center - Seattle, Washington
 
-It's closer to a children's museum than a true museum which is fine but not for me. It's quite good for what it
-is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
+It's closer to a children's museum than a true museum which is fine but not for me. It's quite good for
+what it is. Their IMAX screen is true IMAX so recommended for Dune 2, Avatar 3 etc.
+
+## Cup Noodles Museum - Yokahama, Japan
+
+I suppose this is technically a museum but come on, that's not a real subject. A ton of fun though, come
+prepared with the app so you can listen to the translation of the extremly over-the-top documentary where
+they absolutely gloss over the creator ruthlessly exploiting his patent for profit.
 
 # Unranked
 
@@ -356,9 +392,9 @@ I've been to these but have exactly zero memories so who knows
 - Newseum
 
 [^1]:
-  
-  Admittedly, you can see plenty of better examples of his work if you're willing to road-trip the Midwest
-  but you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
+
+  Admittedly, you can see plenty of better examples of his work if you're willing to road-trip the
+  Midwest but you can't get to [Taliesin](https://www.taliesinpreservation.org/) on the subway.
 
 [^2]:
 
