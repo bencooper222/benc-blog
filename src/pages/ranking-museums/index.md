@@ -126,6 +126,19 @@ If you can, go around Christmas - they have a big ass tree that's very pretty.
 lifetime and to go inside one that was in service is a rare opportunity. The exhibit surrounding it is
 free so no need to pay to go a second time but going once is a must.
 
+# Tokyo National Museum - Tokyo, Japan
+
+There is zero excuse for this museum to not be in the top three. Japan has been conquered by culturally
+extractive Europeans exactly zero times and therefore the country has retained its artifacts. There are
+legitimately stunning pieces in here, including evidence of very old trade with China and so. many.
+statues. of. Buddha. However, it's all presented in a rather boring and uncreative way. The best
+presented exhibit here was the visiting exhibit from the Mexico City Museum of Anthropology (see above)
+and, given the rest of the museum, I wholly credit the Mexicans for that. Frankly, based on Japan and
+India, I'm beginning to think that museum curation is a mostly Western skill.
+
+All that said, the underlying quality of the collection and the subject makes this a must-visit if you're
+in Tokyo.
+
 # Renwick Gallery - Washington, DC
 
 I'm not sure if this counts as a sleeper pick or not? A few people recommended it to me but it didn't
@@ -184,6 +197,22 @@ depicting Chicago:
 
 ![ in the style of utagawa hiroshige, a quiet snowy night in Chicago with a dark blue sky](https://shared.benc.io/in_the_style_of_utagawa_hiroshige_a_quiet_snowy_nig_7576a186-400e-4507-acd4-8ec3148b5ec1-min.png)
 
+# Cahokia Museum - Collinsville, IL (next to St. Louis)
+
+Cahokia is criminally underhyped - there are not many places you will see evidence pre-Colombian North
+American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier
+than they did - it would have been interesting to see what a culture totally foreign to Eurasia but just
+as advanced would have looked like.
+
+# Nezu Museum - Tokyo, Japan
+
+This is a rather small museum in the Aoyama neighborhood. Unlike the Tokyo National Museum, the curation
+here is average, not actively bad. I wouldn't call this a must-do based on the artifacts but they are
+interesting and in-depth: this museum has a large collection of artifacts in specific subjects (like
+Japanese Koh masks) rather than a collection that spans many subjects. Half the museum property is also a
+lovely contemplative garden with some Buddhist statues dispersed throughout. By no means a must-do but a
+good place to relax for a bit.
+
 # Seattle Asian Art Museum - Seattle, Washington
 
 Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself. Their
@@ -192,13 +221,6 @@ traditional Chinese landscape paintings with contemporary cityscapes in a way th
 taste.
 
 The few South Asian artifacts they have are lovely.
-
-# Cahokia Museum - Collinsville, IL (next to St. Louis)
-
-Cahokia is criminally underhyped - there are not many places you will see evidence pre-Colombian North
-American urbanism. I desperately wish the Americas had developed a useful corn and agriculture earlier
-than they did - it would have been interesting to see what a culture totally foreign to Eurasia but just
-as advanced would have looked like.
 
 # Museum of American History - Washington, DC
 
