@@ -53,13 +53,28 @@ The teapots in particular were extremely pretty.
 
 # National Palace Museum - Taipei, Taiwan
 
-The history of the National Palace Museum is much of those artifacts were carted across the Taiwan Strait once it became clear to the Nationalists that the Communist Party would win China's civil war. As a result, this is the best Chinese museum outside of the PRC and arguably the best overall.
+The history of the National Palace Museum is much of those artifacts were carted across the Taiwan Strait
+once it became clear to the Nationalists that the Communist Party would win China's civil war. As a
+result, this is the best Chinese museum outside of the PRC and arguably the best overall.
 
-And, my goodness, it shows! This museum is well put together (still not as good as American museums) and their underlying collection is fabulous. This is a museum where you have to care about the details and especially the dates. You can look at a bowl and think it's just fine and then look at the date and see it's from 5000 BCE. In some ways, this museum is just a repeated reminder - through metallurgy, through pottery, through painting, through sculpture, through weaponry - that China has been a great civilization for longer than most outsiders could comprehend what a great civilization is.
+And, my goodness, it shows! This museum is well put together (still not as good as American museums) and
+their underlying collection is fabulous. This is a museum where you have to care about the details and
+especially the dates. You can look at a bowl and think it's just fine and then look at the date and see
+it's from 5000 BCE. In some ways, this museum is just a repeated reminder - through metallurgy, through
+pottery, through painting, through sculpture, through weaponry - that China has been a great civilization
+for longer than most outsiders could comprehend what a great civilization is.
 
-One way of experiencing each artifact at this museum is looking at an artifact and considering whether it demonstrates _wealth_ or _technology_. Much of the pottery that is impressive on a technical level (and was highly coveted for literal millennia by outsiders) is a demonstration of technology that may be hard to ooh and aah at. On the other hand, the existence of pointless artifacts (like the [coupled vase](https://artsandculture.google.com/asset/coupled-vase-with-flower-and-bird-panels-in-fencai-rose-enamels-anonymous/iwF456hgLRC-yg?hl=en)) is a demonstration of wealth and a society advanced enough that there was a class of artisans who specialized in the pointless.
+One way of experiencing each artifact at this museum is looking at an artifact and considering whether it
+demonstrates _wealth_ or _technology_. Much of the pottery that is impressive on a technical level (and
+was highly coveted for literal millennia by outsiders) is a demonstration of technology that may be hard
+to ooh and aah at. On the other hand, the existence of pointless artifacts (like the
+[coupled vase](https://artsandculture.google.com/asset/coupled-vase-with-flower-and-bird-panels-in-fencai-rose-enamels-anonymous/iwF456hgLRC-yg?hl=en))
+is a demonstration of wealth and a society advanced enough that there was a class of artisans who
+specialized in the pointless.
 
-And, if anyone can find a replica of [this](https://en.m.wikipedia.org/wiki/File:Qing_Jade_Abacus,_Daoguang_Reign.jpg), I will pay all the money.
+And, if anyone can find a replica of
+[this](https://en.m.wikipedia.org/wiki/File:Qing_Jade_Abacus,_Daoguang_Reign.jpg), I will pay all the
+money.
 
 # \*British Museum - London, United Kingdom
 
@@ -181,11 +196,15 @@ pretty and cool objects.
 
 # Art Institute - Chicago, IL
 
-Full disclosure, I was only here for about 2 hours and did not experience everything. I suspect this would increase rank on a re-visit.
+Full disclosure, I was only here for about 2 hours and did not experience everything. I suspect this
+would increase rank on a re-visit.
 
-I somehow contrived to - despite being born a 20min CTA ride away - not go to this museum for the first 25 years of my life. As you might hope, that was a mistake.
+I somehow contrived to - despite being born a 20min CTA ride away - not go to this museum for the first
+25 years of my life. As you might hope, that was a mistake.
 
-I'm found this art museum more legible than most others. Paintings like _Nighthawks_ helps with that as does the variety of styles. As soon I was getting bored with a certain style, there was something radically different to activate a different part of my brain. 
+I'm found this art museum more legible than most others. Paintings like _Nighthawks_ helps with that as
+does the variety of styles. As soon I was getting bored with a certain style, there was something
+radically different to activate a different part of my brain.
 
 # Museum of Natural History - Washington, DC
 
@@ -217,25 +236,31 @@ depicting Chicago:
 
 # de Young Museum - San Francisco, California
 
-The unique parts of this museum - like its Polynesian art exhibit - are top-notch. The pieces of art are relatively new (a few hundred years old at the most) so I was less impressed on a technological level but hard to beat in terms of sheer novelty. 
+The unique parts of this museum - like its Polynesian art exhibit - are top-notch. The pieces of art are
+relatively new (a few hundred years old at the most) so I was less impressed on a technological level but
+hard to beat in terms of sheer novelty.
 
-The exhibits with American painting were boring, at least for someone who's been to at least four museums that have better stuff. The contemporary art was dull and edging more on the crazy side. The Mayan artifacts were cool. There's a Taiwanese visiting exhibit coming soon that looks interesting.
+The exhibits with American painting were boring, at least for someone who's been to at least four museums
+that have better stuff. The contemporary art was dull and edging more on the crazy side. The Mayan
+artifacts were cool. There's a Taiwanese visiting exhibit coming soon that looks interesting.
 
 The tower in the museum is a nice view of San Francisco.
 
 # Seattle Asian Art Museum - Seattle, Washington
 
-Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself.
-Their contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
+Per the name, this museum mostly focuses on East Asian art but it does not temporally limit itself. Their
+contemporary art is the standout in my opinion. Don't miss the Yang Yongliang exhibit: he blends
 traditional Chinese landscape paintings with contemporary cityscapes in a way that quite appeals to my
 taste.
 
 The few South Asian artifacts they have are lovely.
 
-
 # Museum of Fine Arts - Boston, Massachusetts
 
-This museum would be much better for art lovers than it was for me. There were a few classic American Revolutionary War hero paintings (Paul Revere etc) that I liked on a patriotic level. I wish I had a better capacity to appreciate the Monet and DeGas works. The Greek and Egyptian collection were excellent but I think would have benefitted (for me, anyways) from being framed via history, not via art. 
+This museum would be much better for art lovers than it was for me. There were a few classic American
+Revolutionary War hero paintings (Paul Revere etc) that I liked on a patriotic level. I wish I had a
+better capacity to appreciate the Monet and DeGas works. The Greek and Egyptian collection were excellent
+but I think would have benefitted (for me, anyways) from being framed via history, not via art.
 
 # Cahokia Museum - Collinsville, IL (next to St. Louis)
 
@@ -252,7 +277,6 @@ interesting and in-depth: this museum has a large collection of artifacts in spe
 Japanese Koh masks) rather than a collection that spans many subjects. Half the museum property is also a
 lovely contemplative garden with some Buddhist statues dispersed throughout. By no means a must-do but a
 good place to relax for a bit.
-
 
 # Museum of American History - Washington, DC
 
