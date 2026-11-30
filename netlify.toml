@@ -1,3 +1,9 @@
 [build]
   publish = "public/"
   command = "npm run build"
+
+# /some-post.md serves the raw markdown for /some-post/
+[[headers]]
+  for = "/*.md"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"

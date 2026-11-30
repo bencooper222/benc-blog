@@ -1,0 +1,114 @@
+/* Fonts (Merriweather/Montserrat are named but never loaded, so body text falls back to Georgia) */
+@font-face {
+  font-family: 'Hind';
+  font-weight: 700;
+  src: local('Hind Bold'), local('Hind-Bold'), url(/fonts/hind.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-weight: 400;
+  src: local('Open Sans Regular'), local('OpenSans-Regular'), url(/fonts/open400.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Open Sans';
+  font-weight: 700;
+  src: local('Open Sans Bold'), local('OpenSans-Bold'), url(/fonts/open700.woff2) format('woff2');
+}
+
+/* Base typography (from typography-theme-wordpress-2016) */
+html {
+  font: 100%/1.75 'Merriweather', 'Georgia', serif;
+  box-sizing: border-box;
+  overflow-y: scroll;
+  -webkit-text-size-adjust: 100%;
+}
+*, *:before, *:after { box-sizing: inherit; }
+body {
+  --bg: #ffffff;
+  --textNormal: #222;
+  --textTitle: #663399;
+  --textLink: #7547a3;
+  --hr: hsla(0, 0%, 0%, 0.2);
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--textNormal);
+  font-weight: 400;
+  word-wrap: break-word;
+  font-kerning: normal;
+  font-feature-settings: 'kern', 'liga', 'clig', 'calt';
+}
+h1, h2, h3, h4, h5, h6, p, ul, ol, img, table, blockquote, hr {
+  margin: 0 0 1.75rem;
+  padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+  margin-top: 3.5rem;
+  color: inherit;
+  font-weight: 900;
+  text-rendering: optimizeLegibility;
+  line-height: 1.1;
+}
+h1 { font-family: Montserrat, sans-serif; font-size: 2.5rem; }
+h2 { font-size: 1.73286rem; }
+h3 { font-size: 1.4427rem; }
+h4 { font-size: 1rem; letter-spacing: 0.140625em; text-transform: uppercase; }
+h5 { font-size: 0.83255rem; }
+h6 { font-size: 0.75966rem; font-style: italic; }
+a { color: var(--textLink); text-decoration: none; box-shadow: 0 1px 0 0 currentColor; }
+a:hover, a:active { box-shadow: none; outline-width: 0; }
+b, strong { font-weight: 700; }
+small { font-size: 80%; }
+sup { font-size: 75%; line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; }
+img { max-width: 100%; border-style: none; }
+ul { margin-left: 2em; list-style: disc outside; }
+ol { list-style-position: outside; }
+li { margin-bottom: calc(1.75rem / 2); }
+li > ol, li > ul { margin: calc(1.75rem / 2) 0 calc(1.75rem / 2) 1.75rem; }
+li > p { margin-bottom: calc(1.75rem / 2); }
+blockquote *:last-child, li *:last-child, p *:last-child { margin-bottom: 0; }
+blockquote {
+  margin: 0 1.75rem 1.75rem -1.75rem;
+  padding-left: 1.42188rem;
+  font-size: 1.20112rem;
+  line-height: 1.75rem;
+  font-style: italic;
+  border-left: 0.32813rem solid;
+  opacity: 0.8;
+}
+hr { margin-bottom: calc(1.75rem - 1px); background: var(--hr); border: none; height: 1px; }
+table { font-size: 1rem; line-height: 1.75rem; border-collapse: collapse; width: 100%; }
+th { font-weight: 700; }
+td, th {
+  text-align: left;
+  border-bottom: 1px solid hsla(0, 0%, 0%, 0.12);
+  font-feature-settings: 'tnum';
+  padding: 0.875rem 1.16667rem calc(0.875rem - 1px);
+}
+th:first-child, td:first-child { padding-left: 0; }
+th:last-child, td:last-child { padding-right: 0; }
+@media only screen and (max-width: 480px) {
+  ol { margin-left: 1.75rem; }
+  blockquote { margin-left: -1.3125rem; margin-right: 0; padding-left: 0.98438rem; }
+}
+
+/* Footnotes */
+.footnotes p { display: inline; margin-right: 4.5px; }
+.footnotes li { margin-left: 10px; }
+a.footnote-ref { box-shadow: none; font-size: 12.5px; margin-left: 1px; }
+
+/* Layout */
+.container { margin: 0 auto; max-width: 49rem; padding: 2.625rem 1.3125rem; }
+.site-header { display: flex; align-items: center; margin-bottom: 2.625rem; }
+.site-header > * { margin: 0; line-height: 2.625rem; }
+.site-header h1 { font-size: 1.98818rem; }
+.site-header h3 { font-family: Hind, sans-serif; height: 42px; }
+.site-header a { box-shadow: none; color: var(--textTitle); }
+.bio { display: flex; margin-bottom: 3.5rem; }
+.bio img { margin: 0 0.875rem 0 0; width: 3.5rem; height: 3.5rem; border-radius: 50%; }
+.bio p { max-width: 370px; }
+.post-link { font-family: Hind, sans-serif; font-size: 1.75rem; margin-bottom: 0.4375rem; }
+.post-link a { box-shadow: none; }
+.post-title { color: var(--textTitle); }
+.post-meta { font-size: 0.83255rem; line-height: 1.75rem; margin: -1.4rem 0 1.75rem; }
+.site-footer { margin-top: 4.375rem; padding-top: 1.75rem; }
+.site-footer .rss { float: right; }
